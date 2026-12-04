@@ -1,8 +1,10 @@
-const CACHE_NAME = 'sigon-earn-shell-v2';
+const CACHE_NAME = 'sigon-earn-shell-v3';
 const ASSETS_TO_CACHE = [
     './index.html',
     './style.css',
+    './premium.css',
     './script.js',
+    './services.js',
     './pricing.html',
     './pricing.js',
     './how-it-works.html',

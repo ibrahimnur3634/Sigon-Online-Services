@@ -4,9 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>SIGON ONLINE SERVICES</title>
-    <meta name="description" content="Sigon Online Services offers reliable online applications, career support, document services, health and social service registrations, digital accounts, design and business support in Kenya.">
+    <title>SIGON ONLINE SERVICES | Innovative • Reliable • Fast</title>
+    <meta name="description" content="Discover reliable digital services from SIGON ONLINE SERVICES, including web development, documents, applications, business support and more across Kenya.">
     <meta name="theme-color" content="#07152f">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="SIGON ONLINE SERVICES | Innovative • Reliable • Fast">
+    <meta property="og:description" content="Your digital partner for practical, reliable online services in Kenya.">
+    <meta name="twitter:card" content="summary">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -20,9 +24,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="premium.css">
 </head>
 
-<body>
+<body class="premium-home">
 
 <div class="welcome-intro" id="welcomeIntro" aria-hidden="true">
     <div class="intro-grid" aria-hidden="true"></div>
@@ -35,7 +40,7 @@
     <div class="intro-content">
         <div class="intro-orbit" aria-hidden="true"></div>
         <p class="intro-logo">SIGON<span>.</span></p>
-        <p class="intro-title">Reliable Service.</p>
+        <p class="intro-title">Innovative • Reliable • Fast</p>
         <p class="intro-subtitle">Your digital partner in Kenya</p>
     </div>
     <div class="intro-loader">
@@ -49,7 +54,7 @@
     </div>
 </div>
 
-<header>
+<header class="site-header">
     <div class="navbar">
         <a class="logo" href="index.html">SIGON<span>.</span></a>
 
@@ -57,7 +62,7 @@
             <button type="button" class="install-app-button" id="installAppButton" hidden>
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M12 3a1 1 0 0 1 1 1v8.59l2.3-2.3a1 1 0 1 1 1.4 1.42l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.42l2.3 2.3V4a1 1 0 0 1 1-1ZM5 16a1 1 0 0 1 1 1v2h12v-2a1 1 0 1 1 2 0v3a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1Z"/>
-                </svg>
+                </svg><span class="install-app-indicator" aria-hidden="true">V</span>
                 <span>Install App</span>
             </button>
         </div>
@@ -67,133 +72,198 @@
                 aria-expanded="false">☰</button>
 
         <nav id="navMenu" class="nav-links" aria-label="Main navigation">
-            <a href="index.html" aria-current="page">Home</a>
-            <a href="services.html">Services</a>
-            <a href="about.html">About Us</a>
-            <a href="how-it-works.html">How It Works</a>
+            <a href="#home" aria-current="page">Home</a>
+            <a href="#services">Services</a>
+            <a href="#why-sigon">Why SIGON</a>
+            <a href="#how-it-works">How it works</a>
+            <a href="#about-sigon">About</a>
             <a href="pricing.html">Pricing</a>
-            <a href="faq.html">FAQ</a>
-            <a href="terms.html">Terms</a>
-            <a href="contact.html">Contact</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contact">Contact</a>
         </nav>
     </div>
 </header>
 
 <main>
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <span class="tag">YOUR DIGITAL PARTNER IN KENYA</span>
-
-            <h1>SIGON ONLINE SERVICES.<br>
-                <span>Reliable Service.</span></h1>
-
-            <p>
-                Welcome to Sigon Online Services, your trusted partner for
-                online applications, document services and professional digital support.
-            </p>
-
-            <div class="buttons">
-                <a href="services.html" class="btn btn-primary">Explore Services</a>
-
-                <a href="https://wa.me/254759240255"
-                   target="_blank" rel="noopener noreferrer"
-                   class="btn btn-outline">
-                    <svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M12.04 2a9.92 9.92 0 0 0-8.48 15.07L2 22l5.08-1.53A9.96 9.96 0 1 0 12.04 2Zm0 18.1a8.13 8.13 0 0 1-4.14-1.13l-.3-.18-3.02.91.93-2.94-.2-.31A8.14 8.14 0 1 1 12.04 20.1Zm4.47-6.1c-.24-.12-1.43-.71-1.65-.79-.22-.08-.38-.12-.54.12-.16.24-.62.79-.76.95-.14.16-.28.18-.52.06-.24-.12-1.01-.37-1.92-1.19-.71-.63-1.19-1.42-1.33-1.66-.14-.24-.02-.37.1-.49.11-.1.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.31-.74-1.79-.2-.47-.4-.4-.54-.4h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.69 2.58 4.09 3.62.57.25 1.01.4 1.35.51.57.18 1.09.15 1.5.09.46-.07 1.43-.58 1.63-1.15.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28Z"/>
-                    </svg>
+    <section class="premium-hero" id="home" aria-labelledby="heroTitle">
+        <div class="premium-hero-copy">
+            <span class="premium-hero-kicker">Your digital partner in Kenya</span>
+            <h1 id="heroTitle">A smarter way to get things <span>done online.</span></h1>
+            <p>From a polished website to everyday digital support, SIGON ONLINE SERVICES helps make the online world feel a little simpler.</p>
+            <div class="premium-actions">
+                <a class="premium-button premium-button-primary" href="#services">Explore our services <span aria-hidden="true">→</span></a>
+                <a class="premium-button premium-button-secondary" href="https://wa.me/254759240255?text=Hello%20Sigon%20Online%20Services%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2a9.92 9.92 0 0 0-8.48 15.07L2 22l5.08-1.53A9.96 9.96 0 1 0 12.04 2Zm0 18.1a8.13 8.13 0 0 1-4.14-1.13l-.3-.18-3.02.91.93-2.94-.2-.31A8.14 8.14 0 1 1 12.04 20.1Zm4.47-6.1c-.24-.12-1.43-.71-1.65-.79-.22-.08-.38.12-.54.12-.16.24-.62.79-.76.95-.14.16-.28.18-.52.06-.24-.12-1.01-.37-1.92-1.19-.71-.63-1.19-1.42-1.33-1.66-.14-.24-.02-.37.1-.49.11-.1.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.31-.74-1.79-.2-.47-.4-.4-.54-.4h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.69 2.58 4.09 3.62.57.25 1.01.4 1.35.51.57.18 1.09.15 1.5.09.46-.07 1.43-.58 1.63-1.15.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28Z"/></svg>
                     Chat on WhatsApp
                 </a>
             </div>
+            <div class="premium-proof-points" aria-label="Sigon service values">
+                <span>Innovative</span><span>Reliable</span><span>Fast</span>
+            </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+            <div class="hero-glow"></div>
+            <div class="hero-orbit"></div>
+            <div class="hero-dashboard">
+                <div class="dashboard-topline">
+                    <span class="dashboard-brand">SIGON<span>.</span></span>
+                    <span class="dashboard-dots"><i></i><i></i><i></i></span>
+                </div>
+                <span class="dashboard-label">A little help goes a long way</span>
+                <p class="dashboard-welcome">Your next task, made easier.</p>
+                <div class="dashboard-service-list">
+                    <div class="dashboard-service"><span class="dashboard-service-icon">⌘</span> Digital solutions, thoughtfully delivered</div>
+                    <div class="dashboard-service"><span class="dashboard-service-icon">↗</span> Practical support for everyday needs</div>
+                    <div class="dashboard-service"><span class="dashboard-service-icon">✳</span> Clear next steps, right from the start</div>
+                </div>
+                <div class="dashboard-status">Here to help you move forward</div>
+            </div>
+            <div class="hero-floating-note"><strong>Innovative · Reliable · Fast</strong>Digital support, with care.</div>
+        </div>
+    </section>
 
-            <div class="stats">
-                <div class="stat">
-                    <strong>Reliable</strong>
-                    <span>Digital help</span>
-                </div>
-                <div class="stat">
-                    <strong>Affordable</strong>
-                    <span>Fair pricing</span>
-                </div>
-                <div class="stat">
-                    <strong>Convenient</strong>
-                    <span>Easy online support</span>
+    <section class="premium-section service-catalogue" id="services" aria-labelledby="servicesTitle">
+        <div class="premium-container">
+            <div class="premium-section-heading">
+                <span class="premium-eyebrow">Explore our services</span>
+                <h2 id="servicesTitle">The right support for what’s next</h2>
+                <p>Search our digital services or choose a category. Every enquiry opens a WhatsApp draft so you can review it before sending.</p>
+            </div>
+            <div class="catalogue-tools">
+                <label class="catalogue-search">
+                    <span class="catalogue-search-icon" aria-hidden="true">⌕</span>
+                    <span class="visually-hidden">Search services</span>
+                    <input id="serviceSearch" type="search" placeholder="Search services..." autocomplete="off">
+                    <button id="clearServiceSearch" type="button" aria-label="Clear service search" title="Clear search" hidden>×</button>
+                </label>
+                <div class="catalogue-filters" id="serviceFilters" role="group" aria-label="Filter services by category"></div>
+            </div>
+            <p class="catalogue-status" id="serviceResults" role="status" aria-live="polite"></p>
+            <div class="catalog-grid" id="serviceCatalog"></div>
+            <noscript><p class="catalogue-privacy-note">JavaScript is required to search the service catalogue. Contact SIGON ONLINE SERVICES on WhatsApp for help with any of our digital services.</p></noscript>
+            <p class="catalogue-privacy-note">We’ll confirm availability, requirements and any applicable Sigon service charge before work begins. Government and third-party fees, where applicable, are separate.</p>
+        </div>
+    </section>
+
+    <section class="premium-section value-section" id="why-sigon" aria-labelledby="whyTitle">
+        <div class="premium-container">
+            <div class="premium-section-heading">
+                <span class="premium-eyebrow">Why choose SIGON</span>
+                <h2 id="whyTitle">A helpful partner for your digital day</h2>
+                <p>Thoughtful support, clear communication and a practical approach—wherever your next task takes you.</p>
+            </div>
+            <div class="value-grid">
+                <article class="value-card"><span class="value-card-icon" aria-hidden="true">✦</span><h3>Made around your needs</h3><p>Tell us what you’re trying to do. We’ll understand the request and discuss the relevant next steps with you.</p></article>
+                <article class="value-card"><span class="value-card-icon" aria-hidden="true">↗</span><h3>Clear from the start</h3><p>We explain the service scope and applicable charges before work begins, including any separate third-party fees.</p></article>
+                <article class="value-card"><span class="value-card-icon" aria-hidden="true">◎</span><h3>Convenient communication</h3><p>Make an enquiry online and continue the conversation directly through WhatsApp at a pace that works for you.</p></article>
+            </div>
+        </div>
+    </section>
+
+    <section class="premium-section process-section" id="how-it-works" aria-labelledby="processTitle">
+        <div class="premium-container">
+            <div class="premium-section-heading">
+                <span class="premium-eyebrow">How it works</span>
+                <h2 id="processTitle">Simple steps. A clear conversation.</h2>
+                <p>Start with what you need. We’ll talk through the details together.</p>
+            </div>
+            <ol class="process-grid">
+                <li class="process-card"><span class="process-number">01 / EXPLORE</span><h3>Choose a service</h3><p>Browse the catalogue and find the support that fits your task.</p></li>
+                <li class="process-card"><span class="process-number">02 / ENQUIRE</span><h3>Tell us what you need</h3><p>Send an enquiry on WhatsApp or use the contact form below.</p></li>
+                <li class="process-card"><span class="process-number">03 / CONFIRM</span><h3>Agree the next steps</h3><p>We’ll discuss requirements, availability and the applicable service charge.</p></li>
+                <li class="process-card"><span class="process-number">04 / GET SUPPORT</span><h3>Move ahead together</h3><p>Once details are agreed, we’ll assist with the service you requested.</p></li>
+            </ol>
+        </div>
+    </section>
+
+    <section class="premium-section about-section" id="about-sigon" aria-labelledby="aboutTitle">
+        <div class="premium-container">
+            <div class="about-panel">
+                <figure class="about-portrait"><img src="assets/ibrahim-alula-makokha.jpg" alt="SIGON, web designer and digital solutions developer" width="526" height="1130" loading="lazy"></figure>
+                <div class="about-copy">
+                    <span class="premium-eyebrow">About SIGON ONLINE SERVICES</span>
+                    <h2 id="aboutTitle">Digital support with a human touch.</h2>
+                    <p>SIGON ONLINE SERVICES brings creative thinking and practical digital help together. We support individuals and businesses with online tasks, documents, technology and a range of digital services.</p>
+                    <p>Our aim is to make the process clear and approachable: listen to what you need, explain the options, and help you take the next step.</p>
+                    <span class="about-tagline">Innovative • Reliable • Fast</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="services home-services" id="services" aria-labelledby="homeServicesTitle">
-        <div class="section-head">
-            <span class="services-eyebrow">HOW WE CAN HELP</span>
-            <h2 id="homeServicesTitle">Digital support for everyday tasks</h2>
-            <p>Choose a service to get started, or explore the full range of Sigon support.</p>
-        </div>
+    <section class="premium-section contact-section" id="contact" aria-labelledby="contactTitle">
+        <div class="premium-container contact-layout">
+            <div class="contact-intro">
+                <span class="premium-eyebrow">Let’s talk</span>
+                <h2 id="contactTitle">What can we help you with?</h2>
+                <p>Share a few details and we’ll prepare a WhatsApp message for you to review and send. This form does not submit information to a server.</p>
+                <div class="contact-detail"><span class="contact-detail-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><strong>WhatsApp</strong><a href="https://wa.me/254759240255" target="_blank" rel="noopener noreferrer">+254 759 240 255</a></span></div>
+                <div class="contact-detail"><span class="contact-detail-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18m-9-9a14 14 0 0 1 0 18m0-18a14 14 0 0 0 0 18"/></svg></span><span><strong>Service area</strong>Kenya and online customers</span></div>
+            </div>
 
-        <div class="service-grid">
-            <article class="service-card">
-                <div class="service-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4M7 8h10m-10 3h7"/></svg>
-                </div>
-                <h3>Online Applications</h3>
-                <p>Assistance with eCitizen, good conduct applications, passport applications and other online government services.</p>
-                <a href="contact.html?service=Online%20Applications" data-service="Online Applications">Request service →</a>
-            </article>
-            <article class="service-card">
-                <div class="service-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M14 3v5h5M9 13h7m-7 4h7"/></svg>
-                </div>
-                <h3>CV &amp; Career Services</h3>
-                <p>CV writing, professional formatting, cover letters, job applications and document preparation.</p>
-                <a href="contact.html?service=CV%20and%20Career%20Services" data-service="CV and Career Services">Request service →</a>
-            </article>
-            <article class="service-card">
-                <div class="service-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h.01M10 9h.01M13 9h.01M16 9h.01M7 12h.01M10 12h.01M13 12h.01M16 12h.01M8 15h8"/></svg>
-                </div>
-                <h3>Typing &amp; Documents</h3>
-                <p>Typing, editing, PDF conversion, document formatting, scanning, printing and photocopying.</p>
-                <a href="contact.html?service=Typing%20and%20Documents" data-service="Typing and Documents">Request service →</a>
-            </article>
-            <article class="service-card">
-                <div class="service-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3.5 3 8.5 3 12 0v-5M22 9v6"/></svg>
-                </div>
-                <h3>Education Support</h3>
-                <p>Assistance with HELB, KUCCPS, university applications, bursaries, scholarships and online student forms.</p>
-                <a href="contact.html?service=Education%20Support" data-service="Education Support">Request service →</a>
-            </article>
-            <article class="service-card">
-                <div class="service-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m-13 5h18m-11 0v2h4v-2"/></svg>
-                </div>
-                <h3>Business Services</h3>
-                <p>Business registration assistance, business plans, logos, business cards and digital branding.</p>
-                <a href="contact.html?service=Business%20Services" data-service="Business Services">Request service →</a>
-            </article>
-            <article class="service-card">
-                <div class="service-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24"><path d="M4 20V10m5 10V4m5 16v-7m5 7V7M2 20h20"/></svg>
-                </div>
-                <h3>KRA &amp; NTSA Support</h3>
-                <p>Assistance with KRA PIN and returns, TCC, and available NTSA online services.</p>
-                <a href="contact.html?service=KRA%20and%20NTSA%20Support" data-service="KRA and NTSA Support">Request service →</a>
-            </article>
-        </div>
-
-        <div class="home-services-action">
-            <a href="services.html" class="btn btn-primary">View all services</a>
+            <form class="premium-contact-form" id="contactForm">
+                <h3>Send a service enquiry</h3>
+                <label for="customerName">Your name</label>
+                <input type="text" id="customerName" name="name" autocomplete="name" minlength="2" maxlength="70" placeholder="e.g. Alex Otieno" required>
+                <label for="customerPhone">Phone number</label>
+                <input type="tel" id="customerPhone" name="phone" autocomplete="tel" minlength="7" maxlength="20" placeholder="+254 7XX XXX XXX" required>
+                <label for="serviceChoice">Service you’re interested in</label>
+                <select id="serviceChoice" name="service" required>
+                    <option value="">Choose a service</option>
+                    <option>Web Design and Development</option><option>Data and Cloud Services</option><option>Document Services</option><option>Internet Services</option><option>Digital Marketing</option><option>E-commerce Solutions</option><option>Printing and Scanning</option><option>M-PESA Services</option><option>Online Support</option><option>IT Consultation</option><option>Graphic Design</option><option>Computer Services</option><option>CV and Resume Writing</option><option>Online Applications</option><option>Academic Support</option><option>Business Solutions</option><option>Data Entry</option><option>Other Digital Services</option>
+                </select>
+                <label for="customerMessage">How can we help?</label>
+                <textarea id="customerMessage" name="message" minlength="10" maxlength="1000" placeholder="Briefly describe the support you’re looking for..." required></textarea>
+                <button class="premium-button premium-button-primary" type="submit">Continue to WhatsApp <span aria-hidden="true">↗</span></button>
+                <p class="form-note">Your message opens in WhatsApp for you to review before sending. Please don’t include passwords, PINs or verification codes.</p>
+                <p class="form-status" id="contactFormStatus" role="status" aria-live="polite"></p>
+                <a class="form-fallback" id="contactWhatsAppFallback" href="#" target="_blank" rel="noopener noreferrer" hidden>Open your WhatsApp message</a>
+            </form>
         </div>
     </section>
 
+    <section class="premium-section faq-section" id="faq" aria-labelledby="faqTitle">
+        <div class="premium-container">
+            <div class="premium-section-heading">
+                <span class="premium-eyebrow">Frequently asked questions</span>
+                <h2 id="faqTitle">A few things you might be wondering</h2>
+                <p>Need more detail? Send us a message and we’ll be happy to discuss your enquiry.</p>
+            </div>
+            <div class="faq-list">
+                <details class="faq-item"><summary>What services does SIGON ONLINE SERVICES offer?</summary><p>We provide digital support across web design, documents, internet and cloud services, online applications, business and creative work, printing, M-PESA guidance and more. Browse the catalogue above to see all 18 categories.</p></details>
+                <details class="faq-item"><summary>How do I request a service?</summary><p>Choose a service and use its WhatsApp enquiry button, or fill out the contact form. The message opens as a draft for you to review and send.</p></details>
+                <details class="faq-item"><summary>How much does a service cost?</summary><p>Charges depend on the service and its scope. We’ll discuss and confirm the applicable Sigon service charge before work begins. Government and third-party fees are separate where applicable.</p></details>
+                <details class="faq-item"><summary>Do you guarantee approval for online applications?</summary><p>No. We can provide assistance with application steps, but decisions and approvals are made by the relevant institution or service provider.</p></details>
+                <details class="faq-item"><summary>What information should I include in my enquiry?</summary><p>Share a brief description of the service you need and how we can reach you. Never send passwords, account PINs or one-time verification codes.</p></details>
+            </div>
+            <p class="faq-cta">Still have a question? <a href="https://wa.me/254759240255?text=Hello%20Sigon%20Online%20Services%2C%20I%20have%20a%20question." target="_blank" rel="noopener noreferrer">Ask us on WhatsApp</a>.</p>
+        </div>
+    </section>
 </main>
 
-<footer>
-    <p>© <span id="year"></span> <strong>Sigon Online Services</strong>.
-       All rights reserved.</p>
-    <p>SIGON ONLINE SERVICES. Reliable Service.</p>
-    <p><a href="terms.html">Terms and Conditions</a> | <a href="terms.html#privacy-policy">Privacy Policy</a> | <a href="terms.html#refund-policy">Refund Policy</a> | <a href="reviews.html">Customer Reviews</a></p>
-    <p><strong>Designed &amp; Developed by SIGON | Sigon Web Designer</strong></p>
-    <p><em>Think Creative. Go Digital.</em></p>
+<footer class="premium-footer">
+    <div class="premium-container">
+        <div class="footer-content">
+            <div>
+                <a class="footer-brand" href="#home">SIGON<span>.</span></a>
+                <p class="footer-tagline">SIGON ONLINE SERVICES · Innovative • Reliable • Fast</p>
+            </div>
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="#services">Services</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="how-it-works.html">How it works</a>
+                <a href="about.html">About</a>
+                <a href="faq.html">FAQ</a>
+                <a href="reviews.html">Reviews</a>
+                <a href="contact.html">Contact</a>
+                <a href="terms.html">Terms &amp; privacy</a>
+            </nav>
+        </div>
+        <div class="footer-bottom">
+            <span>© <span id="year"></span> SIGON ONLINE SERVICES. All rights reserved.</span>
+            <strong>Designed and developed by Sigon Designers.</strong>
+        </div>
+    </div>
 </footer>
 
 <a class="whatsapp-float"
@@ -218,6 +288,7 @@
 </dialog>
 
 <script src="script.js" defer></script>
+<script src="services.js" defer></script>
 
 </body>
 </html>

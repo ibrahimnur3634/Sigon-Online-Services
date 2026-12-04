@@ -85,19 +85,24 @@ if (menuBtn && navMenu) {
             menuBtn.textContent = '☰';
         });
     });
-}
 
-const serviceLinks = document.querySelectorAll('[data-service]');
-if (serviceLinks.length) {
-    serviceLinks.forEach(link => {
-        link.addEventListener('click', () => {
-            const serviceChoice = document.getElementById('serviceChoice');
-            if (serviceChoice) {
-                serviceChoice.value = link.dataset.service;
-            }
-        });
+    document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && navMenu.classList.contains('open')) {
+            navMenu.classList.remove('open');
+            menuBtn.setAttribute('aria-expanded', 'false');
+            menuBtn.textContent = '☰';
+            menuBtn.focus();
+        }
     });
 }
+
+document.addEventListener('click', event => {
+    const serviceLink = event.target.closest('[data-service]');
+    const serviceChoice = document.getElementById('serviceChoice');
+    if (serviceLink && serviceChoice) {
+        serviceChoice.value = serviceLink.dataset.service;
+    }
+});
 
 const contactForm = document.getElementById('contactForm');
 const serviceChoice = document.getElementById('serviceChoice');
@@ -118,9 +123,26 @@ if (contactForm) {
         const phone = document.getElementById('customerPhone').value.trim();
         const service = document.getElementById('serviceChoice').value;
         const message = document.getElementById('customerMessage').value.trim();
+        const status = document.getElementById('contactFormStatus');
+        const fallback = document.getElementById('contactWhatsAppFallback');
 
-        if (!name || !phone || !service || !message) {
-            alert('Please fill in all the fields.');
+        if (status) {
+            status.textContent = '';
+        }
+        if (fallback) {
+            fallback.hidden = true;
+        }
+
+        if (!contactForm.reportValidity()) {
+            return;
+        }
+
+        const normalizedPhone = phone.replace(/[\s()-]/g, '');
+        if (name.length < 2 || !/^\+?\d{7,15}$/.test(normalizedPhone) ||
+            message.length < 10) {
+            if (status) {
+                status.textContent = 'Please check your name, phone number and message before continuing.';
+            }
             return;
         }
 
@@ -134,8 +156,23 @@ if (contactForm) {
 
         const whatsappURL =
             'https://wa.me/254759240255?text=' + encodeURIComponent(text);
+        const whatsappWindow = window.open(whatsappURL, '_blank');
 
-        window.open(whatsappURL, '_blank', 'noopener,noreferrer');
+        if (whatsappWindow) {
+            whatsappWindow.opener = null;
+            if (status) {
+                status.textContent = 'Your message is ready in WhatsApp. Review it there before sending.';
+            }
+            return;
+        }
+
+        if (fallback) {
+            fallback.href = whatsappURL;
+            fallback.hidden = false;
+        }
+        if (status) {
+            status.textContent = 'Your browser blocked the new tab. Use the link below to open your WhatsApp message.';
+        }
     });
 }
 

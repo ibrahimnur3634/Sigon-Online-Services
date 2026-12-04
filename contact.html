@@ -74,27 +74,38 @@
 
             <form class="contact-form" id="contactForm">
                 <h2>Request a Service</h2>
-                <input type="text" id="customerName" placeholder="Your full name" required>
-                <input type="tel" id="customerPhone" placeholder="Your phone number" required>
-                <select id="serviceChoice" required>
+                <label for="customerName">Your full name</label>
+                <input type="text" id="customerName" name="name" autocomplete="name" minlength="2" maxlength="70" placeholder="Your full name" required>
+                <label for="customerPhone">Your phone number</label>
+                <input type="tel" id="customerPhone" name="phone" autocomplete="tel" minlength="7" maxlength="20" placeholder="Your phone number" required>
+                <label for="serviceChoice">Service you need</label>
+                <select id="serviceChoice" name="service" required>
                     <option value="">Select a service</option>
+                    <option>Web Design and Development</option>
+                    <option>Data and Cloud Services</option>
+                    <option>Document Services</option>
+                    <option>Internet Services</option>
+                    <option>Digital Marketing</option>
+                    <option>E-commerce Solutions</option>
+                    <option>Printing and Scanning</option>
+                    <option>M-PESA Services</option>
+                    <option>Online Support</option>
+                    <option>IT Consultation</option>
+                    <option>Graphic Design</option>
+                    <option>Computer Services</option>
+                    <option>CV and Resume Writing</option>
                     <option>Online Applications</option>
-                    <option>CV and Career Services</option>
-                    <option>Typing and Documents</option>
-                    <option>Education Support</option>
-                    <option>Business Services</option>
-                    <option>KRA and NTSA Support</option>
-                    <option>Health and Social Services</option>
-                    <option>Job Search and Applications</option>
-                    <option>Email and Digital Accounts</option>
-                    <option>Online Bookings</option>
-                    <option>Graphic Design and Social Media</option>
-                    <option>Research and Data Entry</option>
-                    <option>Other Service</option>
+                    <option>Academic Support</option>
+                    <option>Business Solutions</option>
+                    <option>Data Entry</option>
+                    <option>Other Digital Services</option>
                 </select>
-                <textarea id="customerMessage" placeholder="Describe the service you need..." required></textarea>
+                <label for="customerMessage">How can we help?</label>
+                <textarea id="customerMessage" name="message" minlength="10" maxlength="1000" placeholder="Describe the service you need..." required></textarea>
                 <button type="submit" class="btn btn-primary">Send Request on WhatsApp →</button>
                 <p class="note">Submitting opens WhatsApp with your message. You can review it before sending. Never share passwords, PINs or one-time verification codes.</p>
+                <p id="contactFormStatus" role="status" aria-live="polite"></p>
+                <a id="contactWhatsAppFallback" target="_blank" rel="noopener noreferrer" hidden>Open your WhatsApp message</a>
             </form>
         </div>
     </section>
